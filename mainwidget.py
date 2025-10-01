@@ -1,0 +1,7 @@
+from kivy.uix.boxlayout import BoxLayout
+
+class MainWidget(BoxLayout):
+    """
+    Classe com o widget principal.
+    """
+    pass
