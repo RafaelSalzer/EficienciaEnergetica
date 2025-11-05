@@ -1,0 +1,22 @@
+<MainWidget>:
+    orientation: "vertical"
+
+    MDBottomNavigation:
+
+        MDBottomNavigationItem:
+            name: "home"
+            text: "Home"
+            icon: "home"
+
+            MDLabel:
+                text: "Bem-vindo ao app!"
+                halign: "center"
+
+        MDBottomNavigationItem:
+            name: "potencias"
+            text: "Potências"
+            icon: "flash"
+
+            ScrollView:
+                MDList:
+                    id: aparelhos  # ids do KV
